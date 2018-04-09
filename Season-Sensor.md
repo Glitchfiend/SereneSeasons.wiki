@@ -1,4 +1,4 @@
-![](http://i.imgur.com/fLqSd05.png)
+![](https://i.imgur.com/v4lsiBg.png) ![](https://i.imgur.com/1yWCs8B.png) ![](https://i.imgur.com/sm1yRjT.png) ![](https://i.imgur.com/Kl0EiVA.png)
 
 Season Sensors are devices that can be used to get a redstone signal depending on what season it currently is.  You can right click the season sensor to change what season it's detecting, and whenever that season is active, it will give off a redstone signal in all 4 directions.
 
