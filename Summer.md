@@ -1,0 +1,1 @@
+Summer is the 2nd season of the year.
