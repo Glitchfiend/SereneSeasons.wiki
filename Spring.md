@@ -1,6 +1,4 @@
-<p align="center"><img src="https://i.imgur.com/wAyzxIN.png"></p>
-<p align="center"><img src="https://i.imgur.com/Zzo7Utb.png"></p>
-<p align="center"><img src="https://i.imgur.com/11spToD.png"></p>
+![](https://i.imgur.com/opPv2wD.png)
 
 Spring is the 1st season of the year.  It is split up into 3 sub-seasons: Early Spring, Mid Spring, and Late Spring.
 
