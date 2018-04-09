@@ -1,4 +1,4 @@
-<p align="center"><img src="https://i.imgur.com/SDglf9w.png"><img src="https://i.imgur.com/QzBNYAS.png"><img src="https://i.imgur.com/MoXvj82.png"></p>
+![](https://i.imgur.com/Jv35YJT.png)
 
 Summer is the 2nd season of the year.  It is split up into 3 sub-seasons: Early Summer, Mid Summer, and Late Summer.
 
