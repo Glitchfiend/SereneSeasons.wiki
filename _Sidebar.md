@@ -13,7 +13,7 @@
 
 **Blocks**
 
-![](http://i.imgur.com/dsjwUMZ.png) [Season Sensor](https://github.com/Glitchfiend/SereneSeasons/wiki/Season-Sensor)  
+![](https://i.imgur.com/lCdLLoO.png) [Season Sensor](https://github.com/Glitchfiend/SereneSeasons/wiki/Season-Sensor)  
 
 **Items**
 
