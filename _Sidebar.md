@@ -6,7 +6,7 @@
 
 **Features**
 
-![](https://i.imgur.com/TLHZaYV.png) [Seasons](https://github.com/Glitchfiend/SereneSeasons/wiki/Seasons)  
+![](https://i.imgur.com/Ootqid7.png) [Seasons](https://github.com/Glitchfiend/SereneSeasons/wiki/Seasons)  
 
 **Blocks**
 
