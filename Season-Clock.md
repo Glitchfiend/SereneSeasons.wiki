@@ -4,10 +4,10 @@ The Season Clock is used to display the current point in the seasonal cycle.  It
 
 ## Crafting Recipe
 
-![](http://i.imgur.com/WTwW01n.png)
+![](https://i.imgur.com/ojMZg6P.png)
 
 ## Recipes Used In
 
 ### Season Sensor
 
-![](http://i.imgur.com/WvEQJfp.png)
+![](https://i.imgur.com/ILzaIKQ.png)
