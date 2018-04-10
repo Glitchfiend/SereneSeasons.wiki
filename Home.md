@@ -2,6 +2,8 @@
 
 ![](https://i.imgur.com/5RNBDHE.png)
 
+**Serene Seasons** is a Minecraft mod that adds seasons.  **Grass and foliage colors will change** throughout the year, and in the winter, temperatures will shift and **allow for snow to fall in some biomes that don't normally receive any**.  Seasons also affect various other features, like **weather** (More rain in Spring, more storms in Summer, etc.)!
+
 Here you can find crafting recipes, information about core features of the mod, and more!
 
 ## Check the sidebar to get started! -->
