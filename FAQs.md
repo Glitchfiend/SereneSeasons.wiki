@@ -8,3 +8,6 @@ Here are some **frequently asked questions** to help you understand the mod bett
 
 # **Q:** Why doesn't the Day Duration config option work?  
 **A:** It does.  However, it is not for changing the length of the day/night cycle.  It's there for use in conjunction with other mods that change the length of the day/night cycle, as our seasonal cycle is independent from that, and has its own timer.
+
+# **Q:** Can you add support for X mod?  
+**A:** In most cases, any mods that would tie in with Serene Seasons will need to add support on their end.  We provide an API that mod developers can use to check what season it is with their mods, and so on.
