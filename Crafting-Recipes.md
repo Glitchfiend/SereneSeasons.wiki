@@ -11,11 +11,11 @@
 
 ### Season Sensor
 
-![](https://i.imgur.com/ILzaIKQ.png)
+![](https://i.imgur.com/pRrt3UC.png)
 
 # Items
 [Return to top](#top)
 
 ### Season Clock
 
-![](https://i.imgur.com/ojMZg6P.png)
+![](https://i.imgur.com/JpCBwCL.png)
