@@ -2,8 +2,8 @@
 
 **[FAQs](https://github.com/Glitchfiend/SereneSeasons/wiki/FAQs)**  
 
-**[Crafting Recipes](https://github.com/Glitchfiend/SereneSeasons/wiki/Crafting-Recipes)**  
-**[Commands](https://github.com/Glitchfiend/SereneSeasons/wiki/Commands)**  
+![](https://i.imgur.com/SMmDeCb.png) **[Crafting Recipes](https://github.com/Glitchfiend/SereneSeasons/wiki/Crafting-Recipes)**  
+![](https://i.imgur.com/Tc5bD1C.png) **[Commands](https://github.com/Glitchfiend/SereneSeasons/wiki/Commands)**  
 
 **Seasons**
 
