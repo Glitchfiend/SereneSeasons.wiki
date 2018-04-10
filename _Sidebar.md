@@ -3,7 +3,6 @@
 **[FAQs](https://github.com/Glitchfiend/SereneSeasons/wiki/FAQs)**
 
 **[Crafting Recipes](https://github.com/Glitchfiend/SereneSeasons/wiki/Crafting-Recipes)**
-
 **[Commands](https://github.com/Glitchfiend/SereneSeasons/wiki/Commands)**
 
 **Seasons**
