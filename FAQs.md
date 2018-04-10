@@ -7,4 +7,4 @@ Here are some **frequently asked questions** to help you understand the mod bett
 **A:** We will be looking into this in the future!
 
 # **Q:** Why doesn't the Day Duration config option work?  
-**A:** It does.  However, it is not for changing the length of the day/night cycle.  It's there for use in conjunction with other mods that change the length of the day/night cycle, as our seasonal cycle is independent from that.  If you change the length of the day/night cycle with another mod, you'll need to change this option as well.
+**A:** It does.  However, it is not for changing the length of the day/night cycle.  It's there for use in conjunction with other mods that change the length of the day/night cycle, as our seasonal cycle is independent from that, and has its own timer.
