@@ -6,7 +6,7 @@
 
 **[Commands](https://github.com/Glitchfiend/SereneSeasons/wiki/Commands)**
 
-**Calendar Seasons**
+**Temperate Seasons**
 
 ![](https://i.imgur.com/9TzUakw.png) [Spring](https://github.com/Glitchfiend/SereneSeasons/wiki/Spring)  
 ![](https://i.imgur.com/jrYC5Ql.png) [Summer](https://github.com/Glitchfiend/SereneSeasons/wiki/Summer)  
