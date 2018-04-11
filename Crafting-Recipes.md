@@ -9,8 +9,8 @@
 # Blocks
 [Return to top](#top)
 
-### _**NOTE:** This feature has not been implemented yet!_
 ### Greenhouse Glass
+_**NOTE:** This feature has not been implemented yet!_
 
 ![](https://i.imgur.com/kl41zPC.png)
 
