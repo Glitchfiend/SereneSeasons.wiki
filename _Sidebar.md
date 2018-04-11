@@ -6,12 +6,17 @@
 
 **[Commands](https://github.com/Glitchfiend/SereneSeasons/wiki/Commands)**
 
-**Seasons**
+**Calendar Seasons**
 
 ![](https://i.imgur.com/9TzUakw.png) [Spring](https://github.com/Glitchfiend/SereneSeasons/wiki/Spring)  
 ![](https://i.imgur.com/jrYC5Ql.png) [Summer](https://github.com/Glitchfiend/SereneSeasons/wiki/Summer)  
 ![](https://i.imgur.com/HUNMgq2.png) [Autumn](https://github.com/Glitchfiend/SereneSeasons/wiki/Autumn)  
 ![](https://i.imgur.com/cWNM5oC.png) [Winter](https://github.com/Glitchfiend/SereneSeasons/wiki/Winter)  
+
+**Tropic Seasons**
+
+![](https://i.imgur.com/goOOUz8.png) [Wet Season](https://github.com/Glitchfiend/SereneSeasons/wiki/Wet-Season)  
+![](https://i.imgur.com/aotQyGa.png) [Dry Season](https://github.com/Glitchfiend/SereneSeasons/wiki/Dry-Season)  
 
 **Blocks**
 
