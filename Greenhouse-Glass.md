@@ -1,0 +1,7 @@
+![](https://i.imgur.com/kr8bLqx.png)
+
+**Greenhouse Glass** is a block used for building greenhouses.  Greenhouses allow crops to grow out of season, including Winter.  For a crop to survive, there must be greenhouse glass at some distance above it.
+
+## Crafting Recipe
+
+![](https://i.imgur.com/kl41zPC.png)
