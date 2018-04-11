@@ -1,0 +1,1 @@
+**Dry Seasons** are an upcoming feature.  They will affect jungle/desert biomes.
