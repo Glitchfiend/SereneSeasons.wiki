@@ -15,7 +15,7 @@
 
 **Tropical Seasons**
 
-![](https://i.imgur.com/goOOUz8.png) [Wet Season](https://github.com/Glitchfiend/SereneSeasons/wiki/Wet-Season)  
+![](https://i.imgur.com/ZU1dzpN.png) [Wet Season](https://github.com/Glitchfiend/SereneSeasons/wiki/Wet-Season)  
 ![](https://i.imgur.com/aotQyGa.png) [Dry Season](https://github.com/Glitchfiend/SereneSeasons/wiki/Dry-Season)  
 
 **Blocks**
