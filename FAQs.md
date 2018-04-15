@@ -1,5 +1,8 @@
 Here are some **frequently asked questions** to help you understand the mod better, and prevent asking questions that have been answered many times before.
 
+# **Q:** Why aren't my grass/foliage colors changing?  
+**A:** If you're using OptiFine, you must make sure the "Swamp Colors" option is enabled, or colors will not change with vanilla blocks.
+
 # **Q:** Can you make it so leaves die in Autumn/Winter and grow back in Spring?  
 **A:** No.  Most vanilla trees (As well as trees added by other mods) are just straight lines made of logs, and they certainly wouldn't look good without leaves.
 
