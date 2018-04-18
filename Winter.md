@@ -4,4 +4,4 @@
 
 In Winter, the grass and foliage fades in color.
 
-**Biomes shift in temperature**, and **snow can start falling** in biomes that normally don't receive any.  **Animals go into hibernation**, and stop spawning naturally for the duration of the season.  **Precipitation is also more frequent** in Winter.
+**Biomes shift in temperature**, and **snow can start falling** in biomes that normally don't receive any.  **Precipitation is also more frequent** in Winter.
