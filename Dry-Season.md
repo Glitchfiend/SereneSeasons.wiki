@@ -4,4 +4,4 @@
 
 In Dry Season, the grass and foliage turns to a yellow-ish color.
 
-In **Mid Dry Season**, it **won't rain in jungle biomes** that normally receive it.
+In **Mid Dry Season**, it **won't rain in jungle biomes** that normally receive it.  During the **Early/Late Dry Season**, weather will act as it normally does in vanilla Minecraft.
