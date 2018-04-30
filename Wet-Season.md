@@ -4,4 +4,4 @@
 
 In Wet Season, the grass and foliage turns to a lush, green color.
 
-In **Mid Wet Season**, it can **rain in desert biomes** that normally don't receive any.
+In **Mid Wet Season**, it can **rain in desert biomes** that normally don't receive any.  During the **Early/Late Wet Season**, weather will act as it normally does in vanilla Minecraft.
