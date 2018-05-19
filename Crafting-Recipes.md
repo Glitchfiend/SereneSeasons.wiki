@@ -10,7 +10,6 @@
 [Return to top](#top)
 
 ### Greenhouse Glass
-_**NOTE:** This feature has not been implemented yet!_
 
 ![](https://i.imgur.com/Wr445LF.png)
 
