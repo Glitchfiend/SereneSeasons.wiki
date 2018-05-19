@@ -10,7 +10,7 @@ Here are some **frequently asked questions** to help you understand the mod bett
 **A:** No.  Most vanilla trees (As well as trees added by other mods) are just straight lines made of logs, and they certainly wouldn't look good without leaves.
 
 # **Q:** Why aren't seasonal crops working?  
-**A:** By default, any crops not manually added to the fertility config file will be fertile in Spring, Summer, and Autumn.  Additionally, some mods that add crops may not use the proper Forge hooks and methods that are required to cancel their growth event in Winter, so some plants added by other mods, even those that are listed in the config file, will still grow in Winter.  Please report this to the author(s) of those mods, not us, as there's nothing we can do about it.
+**A:** By default, any crops not listed in the fertility config file will be fertile in Spring, Summer, and Autumn.  Additionally, some mods that add crops may not use the proper Forge hooks and methods that are required to cancel their growth event in Winter, so some crops added by other mods, even those that are listed in the config file, can still grow in Winter.  Please report this to the author(s) of those mods, not us, as there's nothing we can do about it.
 
 # **Q:** Can you make it so days are longer in Summer, and shorter in Winter?  
 **A:** We will be looking into this in the future!
