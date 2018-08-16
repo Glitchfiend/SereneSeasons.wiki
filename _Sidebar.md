@@ -6,6 +6,11 @@
 
 **[Commands](https://github.com/Glitchfiend/SereneSeasons/wiki/Commands)**
 
+**Features**
+
+![](https://i.imgur.com/xASV0aJ.png) [Seasons](https://github.com/Glitchfiend/SereneSeasons/wiki/Seasons)  
+![](https://i.imgur.com/uJmM9DM.png) [Crop Fertility](https://github.com/Glitchfiend/SereneSeasons/wiki/Crop-Fertility)  
+
 **Temperate Seasons**
 
 ![](https://i.imgur.com/9TzUakw.png) [Spring](https://github.com/Glitchfiend/SereneSeasons/wiki/Spring)  
