@@ -1,3 +1,5 @@
+![](https://i.imgur.com/pGeTDnv.png)
+
 **Crop Fertility** is a key feature in Serene Seasons.
 
 Throughout the [seasons](https://github.com/Glitchfiend/SereneSeasons/wiki/Seasons), the types of crops you can grow will change.  Crops can be set to grow in any of the temperate seasons, and in biomes affected by tropical seasons, only [Summer](https://github.com/Glitchfiend/SereneSeasons/wiki/Summer) crops will grow.
