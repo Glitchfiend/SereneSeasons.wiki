@@ -1,3 +1,5 @@
+![](https://i.imgur.com/x3EAwJg.png)
+
 **Seasons** are the main feature of Serene Seasons, as the name suggests.
 
 Temperate biomes will go through the normal seasons throughout the year ([Spring](https://github.com/Glitchfiend/SereneSeasons/wiki/Spring), [Summer](https://github.com/Glitchfiend/SereneSeasons/wiki/Summer), [Autumn](https://github.com/Glitchfiend/SereneSeasons/wiki/Autumn), and [Winter](https://github.com/Glitchfiend/SereneSeasons/wiki/Winter)).  Temperatures will shift, grass and foliage colors will change, the chance of rain and storms will fluctuate, and more.  The types of [crops](https://github.com/Glitchfiend/SereneSeasons/wiki/Crop-Fertility) you can grow will also differ from season to season.
