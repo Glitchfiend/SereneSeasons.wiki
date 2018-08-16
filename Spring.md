@@ -4,4 +4,4 @@
 
 In Spring, the grass and foliage transitions to a blue-ish green color, and **biome temperatures start warming up** from Winter towards the end of the season.
 
-**Winter snows start to melt**, and **animals come out of hibernation**.  **Precipitation is also more frequent** in Spring.
+**Winter snows start to melt**, and **precipitation is also more frequent** in Spring.
