@@ -8,11 +8,11 @@ You can see which season(s) a crop is fertile in the **tooltip** that appears wh
 
 When a crop is _in season_, **it will grow as it normally does**, and you'll be able to use bonemeal to grow it faster like normal.  When a crop is _out of season_, **it will not grow at all**, and you will not be able to use bonemeal on it.  To grow out of season crops, you have two options:
 
-- Growing out of season crops underground, as long as they're below a certain Y level (48 by default)
+- Growing out of season crops underground, as long as they're below a certain Y level (48 by default).
 - Using [Greenhouse Glass](https://github.com/Glitchfiend/SereneSeasons/wiki/Greenhouse-Glass) to grow out of season crops above ground.
 
 (_**NOTE:** You can change the max Y level for growing crops underground in the configuration settings!_)
 
-(_**NOTE:** You can change it so out of seasons crops are destroyed, rather than prevented from growing in the configuration settings!_).
+(_**NOTE:** You can change it so out of seasons crops are destroyed, rather than prevented from growing in the configuration settings!_)
 
 By default, Serene Seasons supports **vanilla crops**, as well as **[Pam's HarvestCraft](https://minecraft.curseforge.com/projects/pams-harvestcraft)**.  You are able to add crops from other mods to the list of seasonal crops, although any mod-added crops that aren't explicitly listed in the crop fertility configuration will automatically be fertile in **Spring, Summer, and Autumn**.  If you add a crop from another mod and it doesn't work properly, **please check the [FAQs](https://github.com/Glitchfiend/SereneSeasons/wiki/FAQs) before reporting an issue**.
