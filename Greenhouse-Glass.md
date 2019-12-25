@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/zQvjJIR.png)
 
-**Greenhouse Glass** is a block used for building greenhouses.  Greenhouses allow [crops](https://github.com/Glitchfiend/SereneSeasons/wiki/Crop-Fertility) to grow out of season, even in the Winter.  For a crop to survive, there must be greenhouse glass within 7 blocks above it (_**NOTE:** This can be changed in the configuration settings!_).
+**Greenhouse Glass** is a block used for building greenhouses.  Greenhouses allow [crops](https://github.com/Glitchfiend/SereneSeasons/wiki/Crop-Fertility) to grow out of season, even in the Winter.  For a crop to survive, there must be greenhouse glass within 16 blocks above it (_**NOTE:** This can be changed in the configuration settings!_).
 
 ## Crafting Recipe
 
