@@ -6,7 +6,7 @@ Throughout the [seasons](https://github.com/Glitchfiend/SereneSeasons/wiki/Seaso
 
 You can see which season(s) a crop is fertile in the **tooltip** that appears when you hover over the seeds for the crop, or in some cases, the crop itself.
 
-When a crop is _in season_, **it will grow as it normally does**, and you'll be able to use bonemeal to grow it faster like normal.  When a crop is _out of season_, **it will not grow at all**, and you will not be able to use bonemeal on it.  To grow out of season crops, you have two options.  You can grow crops underground as long as they're below a certain Y level, or you use [Greenhouse Glass](https://github.com/Glitchfiend/SereneSeasons/wiki/Greenhouse-Glass) to protect your crops, allowing them to **grow out of season**, even in the winter.
+When a crop is _in season_, **it will grow as it normally does**, and you'll be able to use bonemeal to grow it faster like normal.  When a crop is _out of season_, **it will not grow at all**, and you will not be able to use bonemeal on it.  To grow out of season crops, you have two options.  You can grow any crops underground as long as they're below a certain Y level (48 by default), or you can use [Greenhouse Glass](https://github.com/Glitchfiend/SereneSeasons/wiki/Greenhouse-Glass) to grow out of season crops above ground.
 
 (_**NOTE:** You can change the max Y level for growing crops underground in the configuration settings!_)
 
