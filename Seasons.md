@@ -1,4 +1,4 @@
-![](https://i.imgur.com/x3EAwJg.png)
+![](https://i.imgur.com/pbK5Smi.png)
 
 **Seasons** are the main feature of Serene Seasons, as the name suggests.
 
