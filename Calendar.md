@@ -14,4 +14,4 @@ The Calendar is also used in the crafting recipe for the [Season Sensor](https:/
 
 ### Season Sensor
 
-![](https://i.imgur.com/pRrt3UC.png)
+![](https://i.imgur.com/2mvwwdp.png)
