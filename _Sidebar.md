@@ -9,7 +9,7 @@
 **Features**
 
 ![](https://i.imgur.com/Zo9vtkg.png) [Seasons](https://github.com/Glitchfiend/SereneSeasons/wiki/Seasons)  
-![](https://i.imgur.com/uJmM9DM.png) [Crop Fertility](https://github.com/Glitchfiend/SereneSeasons/wiki/Crop-Fertility)  
+![](https://i.imgur.com/VrN0zn5.png) [Crop Fertility](https://github.com/Glitchfiend/SereneSeasons/wiki/Crop-Fertility)  
 
 **Temperate Seasons**
 
