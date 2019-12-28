@@ -1,6 +1,10 @@
-![](https://i.imgur.com/N5fH3nj.png)
+![](https://i.imgur.com/J8jvgVm.png)
 
-The **Season Clock** is used to display the current point in the **seasonal cycle**.  It functions like the regular clock item.  The Season Clock is also used in the crafting recipe for the [Season Sensor](https://github.com/Glitchfiend/SereneSeasons/wiki/Season-Sensor).
+The **Calendar** is used to display the current point in the **seasonal cycle**.  It displays the current season, as well as how far along in the season it is.  1 dot is Early, 2 dots is Mid, and 3 dots is Late.
+
+It can also display the current tropical season ([Wet](https://github.com/Glitchfiend/SereneSeasons/wiki/Wet-Season) or [Dry](https://github.com/Glitchfiend/SereneSeasons/wiki/Dry-Season)) if you are in a tropical biome, or the Calendar is placed in an item frame in a tropical biome.
+
+The Calendar is also used in the crafting recipe for the [Season Sensor](https://github.com/Glitchfiend/SereneSeasons/wiki/Season-Sensor).
 
 ## Crafting Recipe
 
