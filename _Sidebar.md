@@ -30,4 +30,4 @@
 
 **Items**
 
-![](https://i.imgur.com/whzwPYo.png) [Season Clock](https://github.com/Glitchfiend/SereneSeasons/wiki/Season-Clock)  
+![](https://i.imgur.com/1CrPF96.png) [Calendar](https://github.com/Glitchfiend/SereneSeasons/wiki/Calendar)  
