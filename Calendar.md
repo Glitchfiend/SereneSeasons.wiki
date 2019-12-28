@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/J8jvgVm.png)
 
-The **Calendar** is used to display the current point in the **seasonal cycle**.  It displays the current season, as well as how far along in the season it is.  1 dot is Early, 2 dots is Mid, and 3 dots is Late.
+The **Calendar** is used to display the **current season**, as well as how far along in the season it is.  1 dot is Early, 2 dots is Mid, and 3 dots is Late.
 
 It can also display the current tropical season ([Wet](https://github.com/Glitchfiend/SereneSeasons/wiki/Wet-Season) or [Dry](https://github.com/Glitchfiend/SereneSeasons/wiki/Dry-Season)) if you are in a tropical biome, or the Calendar is placed in an item frame in a tropical biome.
 
