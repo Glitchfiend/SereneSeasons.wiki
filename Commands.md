@@ -1,8 +1,6 @@
 There are a few different commands you can use in Serene Seasons if you have cheats enabled.
 
-**/ss setseason ____** - Sets the season.
-
-Accepted season names (Must be all lowercase on 1.12 and below):
+**/ss setseason ____** - Sets the season.  Accepted season names (Must be all lowercase on 1.12 and below):
 
 - EARLY_SPRING
 - MID_SPRING
