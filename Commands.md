@@ -2,6 +2,8 @@ There are a few different commands you can use in Serene Seasons if you have che
 
 **NOTE:** Command availability and usage may vary in different versions of the mod.
 
+-------------------
+
 **/ss setseason ____** - Sets the season.  Accepted season names (Must be all lowercase on 1.12 and below):
 
 - EARLY_SPRING
