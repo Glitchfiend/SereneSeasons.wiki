@@ -15,4 +15,11 @@ When a crop is _in season_, **it will grow as it normally does**, and you'll be 
 
 (_**NOTE:** You can change it so out of seasons crops are destroyed, rather than prevented from growing in the configuration settings!_)
 
-By default, Serene Seasons supports **vanilla crops**, as well as **[Pam's HarvestCraft](https://minecraft.curseforge.com/projects/pams-harvestcraft)**.  You are able to add crops from other mods to the list of seasonal crops, although any mod-added crops that aren't explicitly listed in the crop fertility configuration will automatically be fertile in **Spring, Summer, and Autumn**.  If you add a crop from another mod and it doesn't work properly, **please check the [FAQs](https://github.com/Glitchfiend/SereneSeasons/wiki/FAQs) before reporting an issue**.
+By default, Serene Seasons supports **vanilla crops**, as well as the following mods:
+
+- [Pam's HarvestCraft](https://minecraft.curseforge.com/projects/pams-harvestcraft)
+- [Simple Corn](https://www.curseforge.com/minecraft/mc-mods/simple-corn)
+- [Simple Farming](https://www.curseforge.com/minecraft/mc-mods/simple-farming)
+- [XL Food Mod](https://www.curseforge.com/minecraft/mc-mods/xl-food-mod)
+
+You are able to add crops from other mods to the list of seasonal crops, although any mod-added crops that aren't explicitly listed in the crop fertility configuration will automatically be fertile in **Spring, Summer, and Autumn**.  If you add a crop from another mod and it doesn't work properly, **please check the [FAQs](https://github.com/Glitchfiend/SereneSeasons/wiki/FAQs) before reporting an issue**.
