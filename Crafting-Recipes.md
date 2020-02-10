@@ -15,11 +15,11 @@
 
 ### Season Sensor
 
-![](https://i.imgur.com/2mvwwdp.png)
+![](https://i.imgur.com/HgB5pOs.png)
 
 # Items
 [Return to top](#top)
 
 ### Calendar
 
-![](https://i.imgur.com/uya5V0C.png)
+![](https://i.imgur.com/BGvpewE.png)
