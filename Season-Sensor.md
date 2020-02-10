@@ -6,4 +6,4 @@ The strength of the signal correlates to how far it is into the season.  At the 
 
 ## Crafting Recipe
 
-![](https://i.imgur.com/2mvwwdp.png)
+![](https://i.imgur.com/HgB5pOs.png)
