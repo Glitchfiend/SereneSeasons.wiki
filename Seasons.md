@@ -6,4 +6,4 @@ Temperate biomes will go through the normal seasons throughout the year ([Spring
 
 However, tropical biomes, such as deserts, jungles, and savannas, will go through [Wet](https://github.com/Glitchfiend/SereneSeasons/wiki/Wet-Season) and [Dry](https://github.com/Glitchfiend/SereneSeasons/wiki/Dry-Season) seasons.  Additionally, in tropical biomes, you are only able to grow Summer [crops](https://github.com/Glitchfiend/SereneSeasons/wiki/Crop-Fertility) due to the relatively high temperatures (Other crops can still be grown underground or with Greenhouse Glass).
 
-A full year lasts 84 in-game days by default (21 days per season/7 days per sub-season) (_**NOTE:** This can be changed in the configuration settings!_).
+A full year lasts 96 in-game days by default (24 days per season/8 days per sub-season) (_**NOTE:** This can be changed in the configuration settings!_).
