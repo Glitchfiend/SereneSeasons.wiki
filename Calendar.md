@@ -1,4 +1,4 @@
-![](https://i.imgur.com/J8jvgVm.png)
+![](https://i.imgur.com/ekJYz07.png) ![](https://i.imgur.com/GM6k7TC.png) ![](https://i.imgur.com/cYBpW3C.png)
 
 The **Calendar** is used to display the **current season**, as well as how far along in the season it is.  1 dot is Early, 2 dots is Mid, and 3 dots is Late.
 
