@@ -12,11 +12,11 @@ Here are some **frequently asked questions** to help you understand the mod bett
 # **Q:** Why aren't seasonal crops working?  
 **A:** By default, any crops not listed in the fertility config file will be fertile in Spring, Summer, and Autumn.  Additionally, some mods that add crops may not use the proper Forge hooks and methods that are required to cancel their growth event in Winter, so some crops added by other mods, even those that are listed in the config file, can still grow in Winter.  Please report this to the author(s) of those mods, not us, as there's nothing we can do about it.
 
-# **Q:** Can you make it so days are longer in Summer, and shorter in Winter?  
-**A:** We will be looking into this in the future!
-
 # **Q:** Why doesn't the Day Duration config option work?  
 **A:** It does.  However, it is not for changing the length of the day/night cycle.  It's there for use in conjunction with *other* mods that change the length of the day/night cycle, as our seasonal cycle is independent from that, and has its own timer.
+
+# **Q:** Can you make it so days are longer in Summer, and shorter in Winter?  
+**A:** We have no plans to add this at the current time.
 
 # **Q:** Can you add support for X mod?  
 **A:** In most cases, any mods that would tie in with Serene Seasons will need to add support on their end.  We provide an API that mod developers can use to check what season it is with their mods, and so on.
