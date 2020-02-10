@@ -8,10 +8,10 @@ The Calendar is also used in the crafting recipe for the [Season Sensor](https:/
 
 ## Crafting Recipe
 
-![](https://i.imgur.com/uya5V0C.png)
+![](https://i.imgur.com/BGvpewE.png)
 
 ## Recipes Used In
 
 ### Season Sensor
 
-![](https://i.imgur.com/2mvwwdp.png)
+![](https://i.imgur.com/HgB5pOs.png)
