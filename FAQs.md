@@ -1,7 +1,7 @@
 Here are some **frequently asked questions** to help you understand the mod better, and prevent asking questions that have been answered many times before.
 
 # **Q:** Is this mod compatible with X biome mod?  
-**A:** We have native support for Biomes O' Plenty and Traverse.  Other biome mods will technically work, but you will need to manually define their jungle/desert biomes in the biome info config in order for those biomes to use tropical seasons.
+**A:** Serene Seasons automatically works with most biome mods in all aspects, including changing colors, shifting temperatures, and so on.
 
 # **Q:** Why aren't my grass/foliage colors changing?  
 **A:** If you're using OptiFine, you must make sure the "Swamp Colors" option is enabled, or colors will not change with vanilla blocks.  Additionally, if you are using Quark, the Greener Grass option may conflict with Serene Seasons, and should be disabled.
