@@ -3,6 +3,9 @@ Here are some **frequently asked questions** to help you understand the mod bett
 # **Q:** Is this mod compatible with X biome mod?  
 **A:** Serene Seasons automatically works with most biome mods in all aspects, including changing colors, shifting temperatures, and so on.
 
+# **Q:** Why are the seasons out of sync on my server?
+**A:** You need to make sure both the server *and* all players' clients have the same exact config files, especially if you change how long sub-seasons last.
+
 # **Q:** Why aren't my grass/foliage colors changing?  
 **A:** If you're using OptiFine, you must make sure the "Swamp Colors" option is enabled, or colors will not change with vanilla blocks.  Additionally, if you are using Quark, the Greener Grass option may conflict with Serene Seasons, and should be disabled.
 
