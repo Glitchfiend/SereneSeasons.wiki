@@ -6,11 +6,11 @@ Throughout the [seasons](https://github.com/Glitchfiend/SereneSeasons/wiki/Seaso
 
 You can see which season(s) a crop is fertile in the **tooltip** that appears when you hover over the seeds for the crop, or in some cases, the crop itself.
 
-When a crop is _in season_, **it will grow as it normally does**, and you'll be able to use bonemeal to grow it faster like normal.  When a crop is _out of season_, **it will grow very slowly**, and will require more bonemeal than usual to increase its growth stage.  To grow out of season crops, you have three options:
+When a crop is _in season_, **it will grow as it normally does**, and you'll be able to use bonemeal to grow it faster like normal.  When a crop is _out of season_, **it will grow very slowly**, and will require more bonemeal than usual to increase its growth stage.  To grow out of season crops efficiently, you have three options:
 
-- Growing out of season crops underground, as long as they're below a certain Y level (48 by default).
 - Placing glass/stained glass blocks within 16 blocks above crops to grow out of season crops above ground.
 - Using bees.  Bees will pollinate crops regardless of whether they're in season or not.
+- Growing out of season crops underground, as long as they're below a certain Y level (48 by default).
 
 (_**NOTE:** You can change the max Y level for growing crops underground in the configuration settings!_)
 
