@@ -24,8 +24,7 @@
 ![](https://i.imgur.com/NGUsyGw.png) [Dry Season](https://github.com/Glitchfiend/SereneSeasons/wiki/Dry-Season)  
 
 **Blocks**
-
-![](https://i.imgur.com/dEnTWaZ.png) [Greenhouse Glass](https://github.com/Glitchfiend/SereneSeasons/wiki/Greenhouse-Glass)  
+  
 ![](https://i.imgur.com/dXalPKU.png) [Season Sensor](https://github.com/Glitchfiend/SereneSeasons/wiki/Season-Sensor)  
 
 **Items**
