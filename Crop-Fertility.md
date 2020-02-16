@@ -2,18 +2,19 @@
 
 **Crop Fertility** is a key feature in Serene Seasons.
 
-Throughout the [seasons](https://github.com/Glitchfiend/SereneSeasons/wiki/Seasons), the **types of crops you can grow** will change.  Crops can be set to grow in any of the temperate seasons, and in biomes affected by tropical seasons, only [Summer](https://github.com/Glitchfiend/SereneSeasons/wiki/Summer) crops will grow.
+Throughout the [seasons](https://github.com/Glitchfiend/SereneSeasons/wiki/Seasons), the **types of crops you can grow** will change.  Crops can be set to grow in any of the temperate seasons, and in biomes affected by tropical seasons, only [Summer](https://github.com/Glitchfiend/SereneSeasons/wiki/Summer) crops will be in season.
 
 You can see which season(s) a crop is fertile in the **tooltip** that appears when you hover over the seeds for the crop, or in some cases, the crop itself.
 
-When a crop is _in season_, **it will grow as it normally does**, and you'll be able to use bonemeal to grow it faster like normal.  When a crop is _out of season_, **it will not grow at all**, and you will not be able to use bonemeal on it.  To grow out of season crops, you have two options:
+When a crop is _in season_, **it will grow as it normally does**, and you'll be able to use bonemeal to grow it faster like normal.  When a crop is _out of season_, **it will grow very slowly**, and will require more bonemeal to increase its growth stage.  To grow out of season crops, you have three options:
 
 - Growing out of season crops underground, as long as they're below a certain Y level (48 by default).
 - Placing glass/stained glass blocks within 16 blocks above crops to grow out of season crops above ground.
+- Using bees.  Bees will pollinate crops regardless of whether they're in season or not.
 
 (_**NOTE:** You can change the max Y level for growing crops underground in the configuration settings!_)
 
-(_**NOTE:** You can change it so out of seasons crops grow slowly in the configuration settings, rather than being prevented from growing!  There is also an option to destroy crops when they are out of season._)
+(_**NOTE:** You can change it so out of seasons crops can't grow at all in the configuration settings, rather than growing slowly!  There is also an option to destroy crops when they are out of season._)
 
 By default, Serene Seasons supports **vanilla crops**, as well as the following mods:
 
