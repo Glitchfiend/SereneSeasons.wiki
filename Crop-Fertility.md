@@ -13,7 +13,7 @@ When a crop is _in season_, **it will grow as it normally does**, and you'll be 
 
 (_**NOTE:** You can change the max Y level for growing crops underground in the configuration settings!_)
 
-(_**NOTE:** You can change it so out of seasons crops are destroyed, rather than prevented from growing in the configuration settings!_)
+(_**NOTE:** You can change it so out of seasons crops grow slowly, rather than prevented from growing in the configuration settings!  There is also an option to destroy crops when they are out of season._)
 
 By default, Serene Seasons supports **vanilla crops**, as well as the following mods:
 
