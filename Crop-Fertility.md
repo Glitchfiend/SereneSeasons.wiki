@@ -10,7 +10,7 @@ When a crop is _in season_, **it will grow as it normally does**, and you'll be 
 
 - Placing glass/stained glass blocks within 16 blocks above crops to grow out of season crops above ground.
 - Using bees.  Bees will pollinate crops regardless of whether they're in season or not.
-- Growing out of season crops underground, as long as they're below a certain Y level (48 by default) and not visible to the sky.
+- Growing out of season crops underground, as long as they're below a certain Y level (48 by default) and not exposed to the sky.
 
 (_**NOTE:** You can change the max Y level for growing crops underground in the configuration settings!_)
 
