@@ -1,8 +1,5 @@
 Here are some **frequently asked questions** to help you understand the mod better, and prevent asking questions that have been answered many times before.
 
-# **Q:** Can you make a Fabric version?  
-**A:** No.
-
 # **Q:** Is this mod compatible with X biome mod?  
 **A:** Serene Seasons automatically works with most biome mods in all aspects, including changing colors, shifting temperatures, and so on.
 
@@ -26,3 +23,9 @@ Here are some **frequently asked questions** to help you understand the mod bett
 
 # **Q:** Can you add support for X mod?  
 **A:** In most cases, any mods that would tie in with Serene Seasons will need to add support on their end.  We provide an API that mod developers can use to check what season it is with their mods, and so on.
+
+# **Q:** Can you backport newer features to older versions?  
+**A:** No.
+
+# **Q:** Can you make a Fabric version?  
+**A:** No.
