@@ -18,7 +18,7 @@ When a crop is _in season_, **it will grow as it normally does**, and you'll be 
 
 By default, Serene Seasons supports **vanilla crops**, as well as the following mods:
 
-- [Pam's HarvestCraft](https://minecraft.curseforge.com/projects/pams-harvestcraft)
+- [Pam's HarvestCraft 2 - Crops](https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-crops)
 - [Simple Corn](https://www.curseforge.com/minecraft/mc-mods/simple-corn)
 - [Simple Farming](https://www.curseforge.com/minecraft/mc-mods/simple-farming)
 - [XL Food Mod](https://www.curseforge.com/minecraft/mc-mods/xl-food-mod)
