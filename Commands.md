@@ -21,4 +21,4 @@ There are a few different commands you can use in Serene Seasons if you have che
 
 **/ss getseason** - Returns the current season and how far along it is.
 
-**/gamerule doSeasonCycle ____** - Enables or disables the season cycle.  Accepted values are **true** or **false**.
+**/gamerule doSeasonCycle ____** - Enables or disables the season cycle for the world.  Accepted values are **true** or **false**.
