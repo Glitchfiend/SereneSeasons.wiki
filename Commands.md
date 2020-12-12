@@ -4,7 +4,7 @@ There are a few different commands you can use in Serene Seasons if you have che
 
 -------------------
 
-**/ss setseason ____** - Sets the season.  Accepted season names (Must be all lowercase on 1.12 and below):
+**/season set ____** - Sets the season.  Accepted season names (Must be all lowercase on 1.12 and below):
 
 - EARLY_SPRING
 - MID_SPRING
@@ -19,6 +19,6 @@ There are a few different commands you can use in Serene Seasons if you have che
 - MID_WINTER
 - LATE_WINTER
 
-**/ss getseason** - Returns the current season and how far along it is.
+**/season get** - Returns the current season and how far along it is.
 
 **/gamerule doSeasonCycle ____** - Enables or disables the season cycle for the world.  Accepted values are **true** or **false**.
