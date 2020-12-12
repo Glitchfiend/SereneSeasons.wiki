@@ -4,7 +4,7 @@ There are a few different commands you can use in Serene Seasons if you have che
 
 -------------------
 
-**/season set ____** - Sets the season.  Accepted season names (Must be all lowercase on 1.12 and below):
+**/season set ____** - Sets the season.  Accepted season names:
 
 - EARLY_SPRING
 - MID_SPRING
