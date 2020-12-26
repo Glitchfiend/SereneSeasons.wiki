@@ -7,7 +7,7 @@ Here are some **frequently asked questions** to help you understand the mod bett
 **A:** You need to make sure both the server *and* all players' clients have the same exact config files, especially if you change how long sub-seasons last.
 
 # **Q:** Why aren't my grass/foliage colors changing?  
-**A:** If you're using OptiFine, you must make sure the "Swamp Colors" option is enabled, or colors will not change with vanilla blocks.  Additionally, if you are using Quark, the Greener Grass option may conflict with Serene Seasons, and should be disabled.
+**A:** If you're using OptiFine, you must make sure the "Swamp Colors" option is enabled, or colors will not change with vanilla blocks.  The Custom Colors option can also conflict when using a texture pack.  Additionally, if you are using Quark, the Greener Grass option may conflict with Serene Seasons, and should be disabled.
 
 # **Q:** Can you make it so leaves die in Autumn/Winter and grow back in Spring?  
 **A:** No.  Most vanilla trees (As well as trees added by other mods) are just straight lines made of logs, and they certainly wouldn't look good without leaves.
