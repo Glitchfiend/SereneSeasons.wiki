@@ -1,5 +1,11 @@
 Here are some **frequently asked questions** to help you understand the mod better, and prevent asking questions that have been answered many times before.
 
+# **Q:** Does Serene Seasons work with existing worlds?  
+**A:** Yes.
+
+# **Q:** Will existing worlds be messed up if the mod is removed?  
+**A:** For the most part no, but if you remove the mod, snow/ice in biomes that don't normally receive snow will not melt, as this is handled by Serene Seasons.
+
 # **Q:** Is this mod compatible with X biome mod?  
 **A:** Serene Seasons automatically works with most biome mods in all aspects, including changing colors, shifting temperatures, and so on.
 
