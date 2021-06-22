@@ -28,7 +28,7 @@ Here are some **frequently asked questions** to help you understand the mod bett
 **A:** We have no plans to add this at the current time.
 
 # **Q:** Can you add support for X mod?  
-**A:** In most cases, any mods that would tie in with Serene Seasons will need to add support on their end.  We provide an API that mod developers can use to check what season it is with their mods, and so on.
+**A:** Support for crop mods must be added on the other mod's end.
 
 # **Q:** Can you backport newer features to older versions?  
 **A:** No.
