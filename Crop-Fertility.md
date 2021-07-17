@@ -15,11 +15,3 @@ When a crop is _in season_, **it will grow as it normally does**, and you'll be 
 (_**NOTE:** You can change the max Y level for growing crops underground in the configuration settings!_)
 
 (_**NOTE:** You can change it so out of seasons crops can't grow at all in the configuration settings, rather than growing slowly!  There is also an option to destroy crops when they are out of season._)
-
-By default, Serene Seasons supports **vanilla crops**, as well as the following mods:
-
-- [Pam's HarvestCraft 2 - Crops](https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-crops)
-- [Simple Farming](https://www.curseforge.com/minecraft/mc-mods/simple-farming)
-- [XL Food Mod](https://www.curseforge.com/minecraft/mc-mods/xl-food-mod)
-
-You are able to add crops from other mods to the list of seasonal crops, although any mod-added crops that aren't explicitly listed in the crop fertility configuration will automatically be fertile in **Spring, Summer, and Autumn**.  If you add a crop from another mod and it doesn't work properly, **please check the [FAQs](https://github.com/Glitchfiend/SereneSeasons/wiki/FAQs) before reporting an issue**.
