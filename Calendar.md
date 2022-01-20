@@ -5,13 +5,3 @@ The **Calendar** is used to display the **current season**, as well as how far a
 It can also display the current **tropical season** ([Wet](https://github.com/Glitchfiend/SereneSeasons/wiki/Wet-Season) or [Dry](https://github.com/Glitchfiend/SereneSeasons/wiki/Dry-Season)) if you are in a tropical biome, or the Calendar is placed in an item frame in a tropical biome.
 
 The Calendar is also used in the crafting recipe for the [Season Sensor](https://github.com/Glitchfiend/SereneSeasons/wiki/Season-Sensor).
-
-## Crafting Recipe
-
-![](https://i.imgur.com/BGvpewE.png)
-
-## Recipes Used In
-
-### Season Sensor
-
-![](https://i.imgur.com/HgB5pOs.png)
