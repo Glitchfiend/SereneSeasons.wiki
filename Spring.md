@@ -1,4 +1,4 @@
-![](https://i.imgur.com/ts9ikVT.png)
+![](https://i.imgur.com/MhoVzl4.png)
 
 **Spring** is the 1st season of the year for temperate biomes.  It is split up into 3 sub-seasons: Early Spring, Mid Spring, and Late Spring.  Each sub-season lasts 8 in-game days by default (_**NOTE:** This can be changed in the configuration settings!_).
 
