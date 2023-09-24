@@ -15,7 +15,7 @@
 
 ![](https://i.imgur.com/1J1NJdp.png) [Spring](https://github.com/Glitchfiend/SereneSeasons/wiki/Spring)  
 ![](https://i.imgur.com/xyU5ZV8.png) [Summer](https://github.com/Glitchfiend/SereneSeasons/wiki/Summer)  
-![](https://i.imgur.com/epJDVu9.png) [Autumn](https://github.com/Glitchfiend/SereneSeasons/wiki/Autumn)  
+![](https://i.imgur.com/BXM6DN2.png) [Autumn](https://github.com/Glitchfiend/SereneSeasons/wiki/Autumn)  
 ![](https://i.imgur.com/6Y9mY1A.png) [Winter](https://github.com/Glitchfiend/SereneSeasons/wiki/Winter)  
 
 **Tropical Seasons**
