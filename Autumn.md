@@ -1,4 +1,4 @@
-![](https://i.imgur.com/2j3xhfX.png)
+![](https://i.imgur.com/41CnxRH.png)
 
 **Autumn** is the 3rd season of the year for temperate biomes.  It is split up into 3 sub-seasons: Early Autumn, Mid Autumn, and Late Autumn.  Each sub-season lasts 8 in-game days by default (_**NOTE:** This can be changed in the configuration settings!_).
 
