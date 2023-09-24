@@ -1,4 +1,4 @@
-![](https://i.imgur.com/Jv35YJT.png)
+![](https://i.imgur.com/XaO3Khc.png)
 
 **Summer** is the 2nd season of the year for temperate biomes.  It is split up into 3 sub-seasons: Early Summer, Mid Summer, and Late Summer. 
  Each sub-season lasts 8 in-game days by default (_**NOTE:** This can be changed in the configuration settings!_).
