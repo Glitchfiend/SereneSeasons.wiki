@@ -1,4 +1,4 @@
-![](https://i.imgur.com/tZmteHm.png)
+![](https://i.imgur.com/AHfZ2pM.png)
 
 **Winter** is the 4th season of the year for temperate biomes.  It is split up into 3 sub-seasons: Early Winter, Mid Winter, and Late Winter.  Each sub-season lasts 8 in-game days by default (_**NOTE:** This can be changed in the configuration settings!_).
 
