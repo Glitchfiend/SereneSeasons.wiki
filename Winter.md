@@ -4,4 +4,4 @@
 
 In Winter, the grass and foliage fades in color.
 
-**Biome temperatures drop**, allowing **snow to start falling** in biomes that normally don't receive any.  **Precipitation is also more frequent** in Winter, but thunderstorms cannot occur.
+**Biome temperatures drop**, allowing **snow to start falling** in temperate biomes.  **Precipitation is also more frequent** in Winter, but thunderstorms cannot occur.
