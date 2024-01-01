@@ -29,4 +29,4 @@
 
 **Items**
 
-![](https://i.imgur.com/ni84dgo.png) [Calendar](https://github.com/Glitchfiend/SereneSeasons/wiki/Calendar)  
+![](https://raw.githubusercontent.com/Glitchfiend/SereneSeasons/HEAD/src/main/resources/assets/sereneseasons/textures/item/calendar_00.png) [Calendar](https://github.com/Glitchfiend/SereneSeasons/wiki/Calendar)  
