@@ -25,7 +25,7 @@
 
 **Blocks**
   
-![](https://i.imgur.com/dXalPKU.png) [Season Sensor](https://github.com/Glitchfiend/SereneSeasons/wiki/Season-Sensor)  
+![](https://raw.githubusercontent.com/Glitchfiend/SereneSeasons/HEAD/src/main/resources/assets/sereneseasons/textures/block/season_sensor_spring_top.png) [Season Sensor](https://github.com/Glitchfiend/SereneSeasons/wiki/Season-Sensor)  
 
 **Items**
 
