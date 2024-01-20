@@ -6,18 +6,18 @@ There are a few different commands you can use in Serene Seasons if you have che
 
 **/season set ____** - Sets the season.  Accepted season names:
 
-- EARLY_SPRING
-- MID_SPRING
-- LATE_SPRING
-- EARLY_SUMMER
-- MID_SUMMER
-- LATE_SUMMER
-- EARLY_AUTUMN
-- MID_AUTUMN
-- LATE_AUTUMN
-- EARLY_WINTER
-- MID_WINTER
-- LATE_WINTER
+- early_spring
+- mid_spring
+- late_spring
+- early_summer
+- mid_summer
+- late_summer
+- early_autumn
+- mid_autumn
+- late_autumn
+- early_autumn
+- mid_winter
+- late_winter
 
 **/season get** - Returns the current season and how far along it is.
 
