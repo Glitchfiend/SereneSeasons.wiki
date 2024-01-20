@@ -28,10 +28,7 @@ Here are some **frequently asked questions** to help you understand the mod bett
 **A:** We have no plans to add this at the current time.
 
 # **Q:** Can you add support for X mod?  
-**A:** Support for crop mods must be added on the other mod's end.
+**A:** Support for crop mods must be added on the other mod's end, or through a user-made datapack.
 
 # **Q:** Can you backport newer features to older versions?  
-**A:** No.
-
-# **Q:** Can you make a Fabric version?  
 **A:** No.
