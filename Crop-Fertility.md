@@ -4,7 +4,7 @@
 
 Throughout the [seasons](https://github.com/Glitchfiend/SereneSeasons/wiki/Seasons), the **types of crops you can grow** will change.  Crops can be set to grow in any of the temperate seasons, and in biomes affected by tropical seasons, only [Summer](https://github.com/Glitchfiend/SereneSeasons/wiki/Summer) crops will be in season.  Likewise, biomes that always receive snow will only be able to grow Winter crops.
 
-You can see which season(s) a crop is fertile in the **tooltip** that appears when you hover over the seeds for the crop, or in some cases, the crop itself.
+You can see which season(s) a crop is fertile in the **tooltip** that appears when you hover over the seeds for the crop, or in some cases, the crop itself.  Seeds/crops that do not have a fertile season listed will not be affected by seasons at all.
 
 When a crop is _in season_, **it will grow as it normally does**, and you'll be able to use bonemeal to grow it faster like normal.  When a crop is _out of season_, **it will grow very slowly**, and will require more bonemeal than usual to increase its growth stage.  To grow out of season crops efficiently, you have three options:
 
