@@ -7,7 +7,7 @@ Here are some **frequently asked questions** to help you understand the mod bett
 **A:** For the most part no, but if you remove the mod, snow/ice in biomes that don't normally receive snow will not melt, as this is handled by Serene Seasons.
 
 # **Q:** Is this mod compatible with X biome mod?  
-**A:** Serene Seasons automatically works with biome mods in most aspects, including changing colors, shifting temperatures, and so on.  Biome mods may need to properly tag their tropical biomes, although this can also be done with a user-made datapack.
+**A:** Serene Seasons automatically works with biome mods in most aspects, including changing colors, shifting temperatures, and so on.  Biome mods may need to properly tag their tropical biomes so they use tropical seasons, although this can also be done with a user-made datapack.
 
 # **Q:** Why are the seasons out of sync on my server?
 **A:** You need to make sure both the server *and* all players' clients have the same exact config files, especially if you change how long sub-seasons last.
