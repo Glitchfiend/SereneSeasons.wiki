@@ -4,4 +4,4 @@ The **Dry Season** is a tropical season affecting tropical biomes (Jungles, Dese
 
 In the Dry Season, the grass and foliage turns to a yellow-ish color.
 
-In the **Mid Dry Season**, it **won't rain in tropical biomes** that normally receive it.  During the **Early/Late Dry Season**, weather will act as it normally does in vanilla Minecraft.
+In the **Mid Dry Season**, it **won't rain in any tropical biomes**.  During the **Early/Late Dry Season**, weather will act as it normally does in vanilla Minecraft.
