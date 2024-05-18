@@ -1,7 +1,7 @@
 Here are some **frequently asked questions** to help you understand the mod better, and prevent asking questions that have been answered many times before.
 
 # **Q:** Does Serene Seasons work with existing worlds?  
-**A:** Yes.  Please be aware that for multiplayer, Serene Seasons is designed to be a server-side mod, and using it as a client-side mod on servers that do not have the mod installed will not work properly.
+**A:** Yes.  Please be aware that for multiplayer, Serene Seasons is required on both the server and client, and servers that do not have the mod installed will not work as intended.
 
 # **Q:** Will existing worlds be messed up if the mod is removed?  
 **A:** For the most part no, but if you remove the mod, snow/ice in biomes that don't normally receive snow will not melt, as this is handled by Serene Seasons.
